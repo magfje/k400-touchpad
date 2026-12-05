@@ -12,13 +12,6 @@ Even though the K400 presents itself as a mouse, the pad actually knows raw fing
 
 `k400ptp.exe` puts the keyboard into raw mode over the Unifying receiver, spins up a tiny USB/IP server on `localhost` pretending to be a USB Precision Touchpad, and attaches it through [usbip-win2](https://github.com/vadimgrn/usbip-win2). From there Windows loads its own built-in Precision Touchpad driver and handles all the pointer math, scrolling, inertia, and gestures natively.
 
-```mermaid
-flowchart LR
-    K["K400 Plus"] -- "raw finger positions (HID++)" --> A["k400ptp.exe"]
-    A -- "virtual USB touchpad (USB/IP on localhost)" --> U["usbip-win2"]
-    U --> W["Windows Precision Touchpad driver"]
-```
-
 It automatically re-enables raw mode when the keyboard wakes up from sleep, and switches the pad back to normal mouse mode when you quit.
 
 ## Setup
