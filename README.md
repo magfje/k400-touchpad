@@ -23,7 +23,7 @@ It automatically re-enables raw mode when the keyboard wakes up from sleep, and 
 ## Setup
 
 1. Install [usbip-win2](https://github.com/vadimgrn/usbip-win2/releases).
-2. Build with `cargo build --release` (or grab `k400ptp.exe`) and drop the exe in its own folder, e.g. `%LOCALAPPDATA%\Programs\K400 Touchpad\`.
+2. Download `k400ptp.exe` from [Releases](https://github.com/magfje/k400-touchpad/releases) (or build it with `cargo build --release`) and drop it in its own folder, e.g. `%LOCALAPPDATA%\Programs\K400 Touchpad\`.
 3. Run `k400ptp.exe`. You'll get a tray icon (green = active) with a **Start with Windows** toggle.
 
 Pointer speed, scroll direction, tap-to-click, and pinch settings all live in Windows under **Settings > Bluetooth & devices > Touchpad**.
